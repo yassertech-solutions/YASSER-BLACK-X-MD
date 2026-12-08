@@ -1,0 +1,30 @@
+
+# Dependencies
+node_modules/
+
+# WhatsApp authentication sessions
+auth_info_baileys/
+session/
+sessions/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Private credentials
+credentials.json
+secrets.json
